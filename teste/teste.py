@@ -40,4 +40,4 @@ except IOError as e:
     print(f"Detalhes do erro: {e}")
     # Se falhar aqui, o Python pode não ter as permissões necessárias.
 
-print("\n--- Fim do Teste ---")
+print("\n Fim do Teste")
